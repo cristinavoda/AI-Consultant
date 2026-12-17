@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# Manual development requests
+backend/test-request.json
+# API credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Build output
+frontend/dist/
+
+# Manual development requests
+backend/test-request.json

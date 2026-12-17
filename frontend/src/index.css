@@ -1,0 +1,100 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Slab:wght@400;500;600;700&display=swap');
+
+
+:root {
+  
+  --font-ui: 'Inter', sans-serif;
+  --font-consultant: 'Roboto Slab', serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Brand */
+  --color-copper: #B77D54;
+  --color-copper-hover: #C58B62;
+
+  /* Light theme */
+  --bg-primary: #F0EFEC;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #E7E8E9;
+
+  --text-primary: #202124;
+  --text-secondary: #686B70;
+  --text-muted: #92959A;
+
+  --border-color: #DDDEDF;
+  --surface-hover: #E9E8E5;
+
+  /* General */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --transition: 200ms ease;
+}
+
+/* Dark theme */
+
+[data-theme='dark'] {
+  --bg-primary: #191B1E;
+  --bg-secondary: #202124;
+  --bg-tertiary: #292C30;
+
+  --text-primary: #E7E8E9;
+  --text-secondary: #B8BABD;
+  --text-muted: #85898E;
+
+  --border-color: #383B40;
+  --surface-hover: #303338;
+}
+
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition:
+    background var(--transition),
+    color var(--transition);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-copper);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-copper);
+  color: #FFFFFF;
+}
+
+#root {
+  min-height: 100vh;
+}
